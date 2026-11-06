@@ -1,0 +1,31 @@
+# Chiavi delle API (OpenRouter, Pl@ntNet): mai nel repository
+env.txt
+.env
+
+# Dati dei rilievi, foto, database, registri e cache: restano solo sul PC
+data/
+Archivio foto/
+*.log
+*.log.1
+
+# Impostazioni di questo PC (percorsi locali)
+config.json
+.claude/
+
+# Indice ricostruibile dei regolamenti (le trascrizioni OCR in knowledge/ocr si tengono: rifarle costa)
+knowledge/indice.json
+
+# Modelli e materiale di stile ricavati da relazioni e preventivi reali: contengono dati dei clienti
+templates/
+
+# Python e sistema
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+~$*
+
+# Trascrizione di un documento non normativo con dati personali (cartella "Claude outputs")
+knowledge/ocr/3062d170bbb3e4e5.txt
+# Trascrizione salvata con il percorso della cartella di un cliente
+knowledge/ocr/cd0414d396cf583f.txt
