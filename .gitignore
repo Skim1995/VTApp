@@ -29,3 +29,6 @@ desktop.ini
 knowledge/ocr/3062d170bbb3e4e5.txt
 # Trascrizione salvata con il percorso della cartella di un cliente
 knowledge/ocr/cd0414d396cf583f.txt
+
+# Collegamento per l'avvio automatico, legato a questo PC
+*.lnk

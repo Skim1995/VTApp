@@ -2,7 +2,7 @@
 
 L'app per l'iPhone gira sul PC dell'ufficio. Ogni dato e ogni foto vengono salvati prima sul telefono, poi inviati al PC quando c'è rete.
 
-- `avvia.bat`: avvia il server tramite il custode, senza finestre (vedi "Avvio automatico e custode"); `ferma.bat` lo ferma.
+- `avvia.bat`: avvia il server tramite il custode, senza finestre (vedi "Accensione e custode del server"); `ferma.bat` lo ferma.
 - `data\vta.db`: tutti i dati (parchi, piante, valutazioni).
 - `data\files\`: foto e referti strumentali.
 
@@ -450,12 +450,19 @@ Mostrano i punti delle piante (numero e colore della classe CPC), le linee del b
 I modelli sono in `templates\` (copie di due relazioni già consegnate). Puoi sostituirli con versioni più
 recenti, purché mantengano gli stessi titoli di capitolo.
 
-## Avvio automatico e custode del server
+## Accensione e custode del server
 
 Il server non si avvia più con una finestra da lasciare aperta. Lo gestisce un **custode** (`server\custode.py`) che
 gira senza finestre:
-- **All'accesso a Windows** parte da solo, tramite il collegamento "VTA server" in Esecuzione automatica (Win+R,
-  `shell:startup`). Per toglierlo dall'avvio automatico basta eliminare quel collegamento.
+- **Si accende a mano**, per non consumare il PC quando non serve:
+  - l'icona **VTA Rilievi** sul desktop apre il pannello (`pannello.py`); se il server è spento lo accende subito;
+  - il pannello mostra il QR da inquadrare con il telefono, l'indirizzo e il link per aprire l'app sul PC;
+  - "Spegni il server" lo spegne; chiudendo il pannello il server resta acceso;
+  - l'app Pest Proofing ha la sua icona e i due server sono indipendenti.
+- **Avvio automatico all'accesso a Windows**: è stato tolto. Il collegamento è conservato in
+  `C:\VTA-App\VTA server (avvio automatico).lnk`. Per ripristinarlo:
+  1. premi Win+R e scrivi `shell:startup`;
+  2. copia il collegamento nella cartella che si apre.
 - **Controlli:** ogni 30 secondi verifica che il server risponda.
   - Se il server è spento, lo avvia.
   - Se il processo termina, lo riavvia entro circa un minuto.
